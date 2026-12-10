@@ -19,7 +19,7 @@
     "preact": "10.29.7"
   },
   "devDependencies": {
-    "spacefast": "0.5.0",
+    "spacefast": "0.17.0",
     "typescript": "6.0.3"
   }
 }
